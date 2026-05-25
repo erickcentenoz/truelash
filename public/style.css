@@ -1,0 +1,259 @@
+﻿:root {
+  --bg: #f6f6f9;
+  --surface: #ffffff;
+  --primary: #800020; /* Color vino/borgoña elegante de Mundo Lashes */
+  --primary-dark: #5c0017; /* Variación oscura para efectos hover */
+  --text: #222222;
+  --muted: #666666;
+  --border: #e0e0e8;
+  --success: #28a745;
+  --warning: #ffc107;
+  --danger: #dc3545;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site-header {
+  background: var(--primary);
+  color: white;
+  padding: 1rem 1.5rem;
+}
+
+.header-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-content h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.header-content p {
+  margin: 0.35rem 0 0;
+  color: #f0d7ea;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+nav a:hover, nav a.active {
+  opacity: 0.8;
+  border-bottom: 2px solid white;
+}
+
+.page-container, .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.hero,
+.register-section,
+.cards-section,
+.featured-section,
+.products-section,
+.inventory-section,
+.admin-section {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+}
+
+.hero h2, .register-section h2, .cards-section h2, .featured-section h2, .products-section h2, .inventory-section h2 {
+  margin-top: 0;
+}
+
+.hero p,
+.register-section p {
+  color: var(--muted);
+}
+
+.hero-actions {
+  margin-top: 1.5rem;
+}
+
+.btn-primary, .hero-button {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover, .hero-button:hover {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  background: #f3f4f8;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #e4e5eb;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.nav-welcome {
+  margin-left: 1rem;
+  color: #f0d7ea;
+  font-weight: 600;
+}
+
+.auth-status {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #f8f6fb;
+  margin-bottom: 2rem;
+}
+
+.auth-columns {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 820px) {
+  .auth-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.register-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 520px;
+}
+
+.register-form label {
+  font-weight: 600;
+}
+
+.register-form input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fafafa;
+}
+
+.register-form button {
+  padding: 0.95rem 1.25rem;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.form-message {
+  margin: 0;
+  min-height: 1.4rem;
+  color: var(--muted);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-grid,
+.featured-list,
+.product-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card,
+.featured-list article,
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding:
+
+  /* Contenedor principal de Más Vendidos */
+.most-sold-section {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+}
+
+.most-sold-section h2 {
+    color: #800020; /* Tu color borgoña */
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+/* El cuadro donde sale el producto */
+#product-display {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: opacity 0.5s ease;
+}
+
+#p-name {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.price-tag {
+    font-weight: bold;
+    color: #d4af37; /* Dorado elegante */
+    font-size: 1.3rem;
+}

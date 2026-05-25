@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuenta - Mundo Lashes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div>
+        <h1>Mundo Lashes</h1>
+        <p>Accede a tu cuenta o crea una nueva.</p>
+      </div>
+      <nav>
+        <a href="index.html">Inicio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="register-section">
+      <div id="authStatus" class="auth-status hidden"></div>
+      <div id="authColumns" class="auth-columns">
+        <div>
+          <h2>Crear cuenta</h2>
+          <p>Ingresa tu nombre, correo o número de acceso, y una contraseña segura. El teléfono es opcional.</p>
+          <form id="registerForm" class="register-form">
+            <label for="nameInput">Nombre completo</label>
+            <input id="nameInput" name="name" type="text" placeholder="Tu nombre completo" required>
+
+            <label for="phoneInput">Teléfono (opcional)</label>
+            <input id="phoneInput" name="phone" type="tel" placeholder="+50512345678">
+
+            <label for="loginInput">Correo o número de acceso</label>
+            <input id="loginInput" name="login" type="text" placeholder="correo@dominio.com o +50512345678" required>
+
+            <label for="passwordInput">Contraseña</label>
+            <input id="passwordInput" name="password" type="password" placeholder="Mínimo 6 caracteres" required>
+
+            <button type="submit">Crear cuenta</button>
+            <p id="registerMessage" class="form-message"></p>
+          </form>
+        </div>
+
+        <div>
+          <h2>Iniciar sesión</h2>
+          <p>Accede con tu correo electrónico o número y contraseña.</p>
+          <form id="loginForm" class="register-form">
+            <label for="loginLoginInput">Correo o número</label>
+            <input id="loginLoginInput" name="login" type="text" placeholder="correo@dominio.com o +50512345678" required>
+
+            <label for="loginPasswordInput">Contraseña</label>
+            <input id="loginPasswordInput" name="password" type="password" placeholder="Tu contraseña" required>
+
+            <button type="submit">Iniciar sesión</button>
+            <p id="loginMessage" class="form-message"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mundo Lashes Inventory &copy; 2026</p>
+  </footer>
+
+  <script src="auth.js"></script>
+</body>
+</html>

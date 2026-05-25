@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "login": "erickcenteno01@gmail.com",
+    "password": "$2a$10$4NfBevdsQ6PGkihQO7qvz.p./mW82R.ZelDxbQ1pXscmuOzMxB/p6",
+    "createdAt": "2026-05-24T22:34:04.296Z"
+  },
+  {
+    "id": 2,
+    "login": "angelorozcv@gmail.com",
+    "password": "$2a$10$PgM5S039zHci9PwlNVg.Y.HHyatzKsjqPaIalQL9lKWOzuy0YH7k.",
+    "createdAt": "2026-05-24T23:00:06.092Z"
+  }
+]

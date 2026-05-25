@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Lashes - Sistema de Inventario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div>
+        <a href="index.html" style="text-decoration: none; color: inherit;">
+          <h1>Mundo Lashes</h1>
+        </a>
+      </div>
+      <nav>
+        <a href="categorias.html">Categorías</a>
+        <a href="productos.html">Productos</a>
+        <a id="accountNavLink" href="auth.html">Cuenta</a>
+        <a id="logoutNavLink" href="#" class="hidden">Cerrar sesión</a>
+        <span id="navWelcome" class="nav-welcome hidden"></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <section class="most-sold-section">
+      <h2>Más Vendidos</h2>
+      <div id="carousel-container" class="carousel">
+        <div id="product-display" class="product-card">
+          <h3 id="p-name">Cargando...</h3>
+          <p id="p-desc"></p>
+          <span id="p-price" class="price-tag"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Mundo Lashes. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="shop.js"></script>
+</body>
+</html>
